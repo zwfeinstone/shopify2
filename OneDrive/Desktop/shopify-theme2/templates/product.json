@@ -15,8 +15,8 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "{{ product.vendor }}",
-            "text_style": "body"
+            "text": "Recovery-owned coffee for smoother mornings",
+            "text_style": "uppercase"
           }
         },
         "title": {
@@ -27,9 +27,21 @@
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {}
         },
+        "custom_liquid_intro": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class='sobrew-pdp-intro'><p class='sobrew-pdp-intro__lead'>A smooth medium roast with honey, dried fruit, and dark chocolate notes.</p><p class='sobrew-pdp-intro__body'>Fourth Dimension is built for mornings that need clarity, comfort, and a little more intention.</p></div>"
+          }
+        },
         "price": {
           "type": "price",
           "settings": {}
+        },
+        "custom_liquid_flavor": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class='sobrew-pdp-flavor'><span>Medium roast</span><span>Honey, dried fruit, dark chocolate</span><span>Whole bean or ground</span></div>"
+          }
         },
         "variant_picker": {
           "type": "variant_picker",
@@ -41,6 +53,12 @@
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
+        },
+        "custom_liquid_purchase_heading": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class='sobrew-pdp-purchase'><p class='sobrew-pdp-purchase__eyebrow'>Choose your ritual</p><p class='sobrew-pdp-purchase__text'>Pick your grind, then decide whether you want a one-time bag or 10% off on repeat delivery.</p></div>"
+          }
         },
         "subscriptions_app_block_eaLjRn": {
           "type": "shopify://apps/subscriptions/blocks/app-block/a3bfe9ec-96f8-4508-a003-df608a36d2ad",
@@ -57,18 +75,60 @@
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
-            "show_dynamic_checkout": true,
+            "show_dynamic_checkout": false,
             "show_gift_card_recipient": true
+          }
+        },
+        "custom_liquid_reassurance": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class='sobrew-pdp-reassurance'><span>Free shipping over $35</span><span>Skip or cancel anytime</span><span>$1 per retail bag funds Sobrew Impact Grants</span></div>"
+          }
+        },
+        "icon_with_text_Q7x5hJ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "truck",
+            "image_1": "",
+            "heading_1": "Fast shipping",
+            "icon_2": "heart",
+            "image_2": "",
+            "heading_2": "Recovery impact",
+            "icon_3": "star",
+            "image_3": "",
+            "heading_3": "11 five-star reviews"
           }
         },
         "description": {
           "type": "description",
           "settings": {}
         },
-        "share": {
-          "type": "share",
+        "collapsible_tab_flavor": {
+          "type": "collapsible_tab",
           "settings": {
-            "share_label": "Share"
+            "heading": "Flavor and brew guide",
+            "icon": "serving_dish",
+            "content": "<p><strong>Roast profile:</strong> Medium roast</p><p><strong>Tasting notes:</strong> Honey, dried fruit, dark chocolate</p><p><strong>Best for:</strong> Drip, espresso, French press, and pour over</p><p><strong>Vibe:</strong> Centered. Awake. Spiritual.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping and freshness",
+            "icon": "truck",
+            "content": "<p>Orders over $35 ship free. Sobrew is roasted in small batches and packed for a dependable, gift-ready arrival.</p><p>If you subscribe, you can skip or cancel anytime.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_mission": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Mission impact",
+            "icon": "heart",
+            "content": "<p>Sobrew is recovery-owned, and $1 from every retail bag supports Sobrew Impact Grants and recovery-related support efforts.</p><p>The mission builds trust because it comes from lived experience, not borrowed branding.</p>",
+            "page": ""
           }
         }
       },
@@ -76,19 +136,26 @@
         "text",
         "title",
         "judge_me_reviews_preview_badge_KyGwYt",
+        "custom_liquid_intro",
         "price",
+        "custom_liquid_flavor",
         "variant_picker",
         "quantity_selector",
+        "custom_liquid_purchase_heading",
         "subscriptions_app_block_eaLjRn",
         "buy_buttons",
+        "custom_liquid_reassurance",
+        "icon_with_text_Q7x5hJ",
         "description",
-        "share"
+        "collapsible_tab_flavor",
+        "collapsible_tab_shipping",
+        "collapsible_tab_mission"
       ],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
-        "media_size": "medium",
-        "constrain_to_viewport": true,
+        "media_size": "large",
+        "constrain_to_viewport": false,
         "media_fit": "contain",
         "gallery_layout": "stacked",
         "mobile_thumbnails": "hide",
@@ -96,26 +163,8 @@
         "image_zoom": "lightbox",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 44
-      }
-    },
-    "related-products": {
-      "type": "related-products",
-      "settings": {
-        "heading": "You may also like",
-        "heading_size": "h2",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "padding_top": 36,
-        "padding_bottom": 68
+        "padding_top": 32,
+        "padding_bottom": 28
       }
     },
     "1756733820e6db193c": {
@@ -135,11 +184,29 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Keep Sobrew on rotation",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
     }
   },
   "order": [
     "main",
-    "related-products",
-    "1756733820e6db193c"
+    "1756733820e6db193c",
+    "related-products"
   ]
 }

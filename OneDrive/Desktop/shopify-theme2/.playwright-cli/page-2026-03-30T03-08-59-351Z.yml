@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - region "Announcement" [ref=e6]:
+    - paragraph [ref=e7]: Free shipping on orders $35+ | Purpose-led coffee supporting recovery
+  - banner [ref=e10]:
+    - link "Sobrew" [ref=e11] [cursor=pointer]:
+      - /url: /
+      - img "Sobrew" [ref=e13]
+    - navigation [ref=e14]:
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - link "Home" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e18]: Home
+        - listitem [ref=e19]:
+          - link "Our Story" [ref=e20] [cursor=pointer]:
+            - /url: /pages/how-we-walk-the-walk
+            - generic [ref=e21]: Our Story
+        - listitem [ref=e22]:
+          - link "Meet the Team" [ref=e23] [cursor=pointer]:
+            - /url: /pages/meet-the-team
+            - generic [ref=e24]: Meet the Team
+        - listitem [ref=e25]:
+          - link "Wholesale" [ref=e26] [cursor=pointer]:
+            - /url: /pages/wholesale
+            - generic [ref=e27]: Wholesale
+        - listitem [ref=e28]:
+          - link "Contact" [ref=e29] [cursor=pointer]:
+            - /url: /pages/contact
+            - generic [ref=e30]: Contact
+    - generic [ref=e31]:
+      - group [ref=e33]:
+        - button "Search" [ref=e34] [cursor=pointer]:
+          - img [ref=e37]
+      - link "Log in" [ref=e39] [cursor=pointer]:
+        - /url: https://sobrew.com/customer_authentication/redirect?locale=en&region_country=US
+        - img [ref=e41]
+        - generic [ref=e43]: Log in
+      - link "Cart" [ref=e44] [cursor=pointer]:
+        - /url: /cart
+        - img [ref=e46]
+        - generic [ref=e48]: Cart
+  - main [ref=e49]:
+    - generic [ref=e51]:
+      - paragraph [ref=e52]: "404"
+      - heading "Page not found" [level=1] [ref=e53]
+      - link "Continue shopping" [ref=e54] [cursor=pointer]:
+        - /url: /collections/all
+  - generic [ref=e57]:
+    - heading "Join the Sobrew list" [level=2] [ref=e58]
+    - paragraph [ref=e60]: Get new roasts, launches, and recovery-minded updates delivered with a little more intention.
+    - generic [ref=e64]:
+      - textbox "Email" [ref=e65]
+      - generic: Email
+      - button "Subscribe" [ref=e66] [cursor=pointer]:
+        - img [ref=e68]
+  - contentinfo [ref=e71]:
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - heading "Sobrew" [level=2] [ref=e75]
+        - paragraph [ref=e77]: Purpose-led coffee presented with a calmer, more elevated storefront from first click to checkout.
+      - generic [ref=e78]:
+        - heading "Explore" [level=2] [ref=e79]
+        - list [ref=e80]:
+          - listitem [ref=e81]:
+            - link "Home" [ref=e82] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e83]:
+            - link "Our Story" [ref=e84] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+          - listitem [ref=e85]:
+            - link "Meet the Team" [ref=e86] [cursor=pointer]:
+              - /url: /pages/meet-the-team
+          - listitem [ref=e87]:
+            - link "Wholesale" [ref=e88] [cursor=pointer]:
+              - /url: /pages/wholesale
+          - listitem [ref=e89]:
+            - link "Contact" [ref=e90] [cursor=pointer]:
+              - /url: /pages/contact
+      - generic [ref=e91]:
+        - heading "Need help?" [level=2] [ref=e92]
+        - paragraph [ref=e94]: Questions about orders, gifting, or bringing Sobrew into your space? Reach out and we will point you in the right direction.
+    - generic [ref=e95]:
+      - generic [ref=e98]:
+        - generic [ref=e99]: Payment methods
+        - list [ref=e100]:
+          - listitem [ref=e101]:
+            - img "American Express" [ref=e102]
+          - listitem [ref=e111]:
+            - img "Apple Pay" [ref=e112]
+          - listitem [ref=e123]:
+            - img "Diners Club" [ref=e124]
+          - listitem [ref=e128]:
+            - img "Discover" [ref=e129]
+          - listitem [ref=e138]:
+            - img "Google Pay" [ref=e139]
+          - listitem [ref=e147]:
+            - img "Mastercard" [ref=e148]
+          - listitem [ref=e154]:
+            - img "PayPal" [ref=e155]
+          - listitem [ref=e161]:
+            - img "Shop Pay" [ref=e162]
+          - listitem [ref=e166]:
+            - img "Visa" [ref=e167]
+      - generic [ref=e172]:
+        - generic [ref=e173]:
+          - text: © 2026,
+          - link "Sobrew" [ref=e174] [cursor=pointer]:
+            - /url: /
+        - link "Powered by Shopify" [ref=e176] [cursor=pointer]:
+          - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - list [ref=e177]:
+          - listitem [ref=e178]:
+            - text: ·
+            - link "Privacy policy" [ref=e180] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e181]:
+            - text: ·
+            - link "Refund policy" [ref=e183] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e184]:
+            - text: ·
+            - link "Terms of service" [ref=e186] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e187]:
+            - text: ·
+            - link "Contact information" [ref=e189] [cursor=pointer]:
+              - /url: /policies/contact-information
+          - listitem [ref=e190]:
+            - text: ·
+            - link "Shipping policy" [ref=e192] [cursor=pointer]:
+              - /url: /policies/shipping-policy
+          - listitem [ref=e193]:
+            - text: ·
+            - link "Cancellation policy" [ref=e195] [cursor=pointer]:
+              - /url: /policies/subscription-policy
+  - iframe [ref=e197]:
+    - generic [ref=f18e4]:
+      - button [ref=f18e7] [cursor=pointer]:
+        - img [ref=f18e9]
+        - img [ref=f18e12]
+      - generic [ref=f18e15]:
+        - generic [ref=f18e18]:
+          - link "Logo" [ref=f18e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/a7mxi8-x1
+            - img "Logo" [ref=f18e20]
+          - generic [ref=f18e22]:
+            - generic [ref=f18e23]: Development (5c47fb-LAPTOP-OBV9F51F)
+            - generic [ref=f18e24]: Draft
+        - generic [ref=f18e26]:
+          - button "Hide bar" [ref=f18e28] [cursor=pointer]:
+            - generic [ref=f18e29]: Hide bar
+          - button "Copy link" [ref=f18e32] [cursor=pointer]:
+            - img [ref=f18e36]
+            - generic [ref=f18e38]: Copy link
+  - generic "Shopify online store chat" [ref=e198]:
+    - button "Chat 1" [ref=e200] [cursor=pointer]:
+      - img [ref=e201]
+      - generic [ref=e203]: Chat
+      - generic [ref=e204]: "1"

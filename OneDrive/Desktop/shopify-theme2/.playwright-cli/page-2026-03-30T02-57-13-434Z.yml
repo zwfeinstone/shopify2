@@ -1,0 +1,191 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - banner [ref=e5]:
+    - group [ref=e7]:
+      - button "Search" [ref=e8] [cursor=pointer]:
+        - img [ref=e11]
+    - heading "Sobrew" [level=1] [ref=e13]:
+      - link "Sobrew" [ref=e14] [cursor=pointer]:
+        - /url: /
+        - img "Sobrew" [ref=e16]
+    - navigation [ref=e17]:
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - link "Home" [ref=e20] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e21]: Home
+        - listitem [ref=e22]:
+          - link "Our Story" [ref=e23] [cursor=pointer]:
+            - /url: /pages/how-we-walk-the-walk
+            - generic [ref=e24]: Our Story
+        - listitem [ref=e25]:
+          - link "Meet the Team" [ref=e26] [cursor=pointer]:
+            - /url: /pages/meet-the-team
+            - generic [ref=e27]: Meet the Team
+        - listitem [ref=e28]:
+          - link "Wholesale" [ref=e29] [cursor=pointer]:
+            - /url: /pages/wholesale
+            - generic [ref=e30]: Wholesale
+        - listitem [ref=e31]:
+          - link "Contact" [ref=e32] [cursor=pointer]:
+            - /url: /pages/contact
+            - generic [ref=e33]: Contact
+    - generic [ref=e34]:
+      - link "Log in" [ref=e35] [cursor=pointer]:
+        - /url: https://sobrew.com/customer_authentication/redirect?locale=en&region_country=US
+        - img [ref=e38]
+        - generic [ref=e40]: Log in
+      - link "Cart" [ref=e41] [cursor=pointer]:
+        - /url: /cart
+        - img [ref=e43]
+        - generic [ref=e45]: Cart
+  - region "Announcement" [ref=e49]:
+    - paragraph [ref=e50]: ✨ Free Shipping on Orders $35+ ✨
+  - main [ref=e51]:
+    - generic [ref=e54]:
+      - generic:
+        - generic:
+          - heading [level=2]
+    - heading "Funding Recovery, One Cup at a Time" [level=2] [ref=e60]
+    - generic [ref=e65]:
+      - region "Gallery Viewer" [ref=e67]:
+        - generic [ref=e68]:
+          - link "Skip to product information" [ref=e69] [cursor=pointer]:
+            - /url: "#ProductInfo-template--19190551904500__featured_product_rLnUpq"
+          - list [ref=e70]:
+            - listitem [ref=e71]:
+              - generic [ref=e73]:
+                - img [ref=e76]
+                - button "Open media 1 in modal":
+                  - generic [ref=e81]: Open media 1 in modal
+      - generic [ref=e83]:
+        - heading "Sobrew Fourth Dimension" [level=2] [ref=e84]
+        - generic [ref=e87]:
+          - button "5.00 stars" [ref=e88]:
+            - generic [ref=e89]: 
+            - generic [ref=e90]: 
+            - generic [ref=e91]: 
+            - generic [ref=e92]: 
+            - generic [ref=e93]: 
+          - text: 11 reviews
+        - status [ref=e94]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: Regular price
+            - generic [ref=e99]: $20.00 USD
+        - generic [ref=e100]:
+          - link "Shipping" [ref=e101] [cursor=pointer]:
+            - /url: /policies/shipping-policy
+          - text: calculated at checkout.
+        - paragraph [ref=e106]:
+          - generic [ref=e107]:
+            - text: Pay over time for orders over $35.00 with
+            - img "Shop Pay" [ref=e109]
+          - generic [ref=e113]:
+            - button "Learn more about Shop Pay Installments" [ref=e115] [cursor=pointer]: Learn more
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - generic [ref=e118]: Your purchasing power is
+                - iframe
+                - generic [ref=e119]: .
+              - button "Learn more about Shop Pay Installments" [ref=e120] [cursor=pointer]: Learn more
+        - group "Type" [ref=e122]:
+          - generic [ref=e123]: Type
+          - radio "Whole Bean 12 oz" [checked] [ref=e124]
+          - generic [ref=e125] [cursor=pointer]: Whole Bean 12 oz
+          - radio "Ground 12 oz" [ref=e126]
+          - generic [ref=e127] [cursor=pointer]: Ground 12 oz
+        - generic [ref=e128]:
+          - generic [ref=e129]: Quantity
+          - generic [ref=e131]:
+            - button "Decrease quantity for Sobrew Fourth Dimension" [ref=e132]:
+              - generic [ref=e133]: Decrease quantity for Sobrew Fourth Dimension
+              - generic:
+                - img
+            - spinbutton "Quantity" [ref=e134]: "1"
+            - button "Increase quantity for Sobrew Fourth Dimension" [ref=e135] [cursor=pointer]:
+              - generic [ref=e136]: Increase quantity for Sobrew Fourth Dimension
+              - generic:
+                - img
+        - button "Add to cart" [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]: Add to cart
+        - button "Share" [ref=e144] [cursor=pointer]:
+          - img [ref=e146]
+          - text: Share
+        - link "View full details" [ref=e150] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+          - text: View full details
+          - img [ref=e151]
+  - generic [ref=e158]:
+    - heading "Subscribe to our emails" [level=2] [ref=e159]
+    - paragraph [ref=e161]: Subscribe to our mailing list for insider news, product launches, and more.
+    - generic [ref=e165]:
+      - textbox "Email" [ref=e166]
+      - generic: Email
+      - button "Subscribe" [ref=e167] [cursor=pointer]:
+        - img [ref=e169]
+  - contentinfo [ref=e172]:
+    - button "Follow on Shop" [ref=e178] [cursor=pointer]:
+      - img [ref=e181]
+      - generic [ref=e183]:
+        - text: Follow on
+        - img "Shop" [ref=e184]
+    - generic [ref=e186]:
+      - generic [ref=e189]:
+        - generic [ref=e190]: Payment methods
+        - list [ref=e191]:
+          - listitem [ref=e192]:
+            - img "American Express" [ref=e193]
+          - listitem [ref=e202]:
+            - img "Apple Pay" [ref=e203]
+          - listitem [ref=e214]:
+            - img "Diners Club" [ref=e215]
+          - listitem [ref=e219]:
+            - img "Discover" [ref=e220]
+          - listitem [ref=e229]:
+            - img "Google Pay" [ref=e230]
+          - listitem [ref=e238]:
+            - img "Mastercard" [ref=e239]
+          - listitem [ref=e245]:
+            - img "PayPal" [ref=e246]
+          - listitem [ref=e252]:
+            - img "Shop Pay" [ref=e253]
+          - listitem [ref=e257]:
+            - img "Visa" [ref=e258]
+      - generic [ref=e263]:
+        - generic [ref=e264]:
+          - text: © 2026,
+          - link "Sobrew" [ref=e265] [cursor=pointer]:
+            - /url: /
+        - link "Powered by Shopify" [ref=e267] [cursor=pointer]:
+          - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - list [ref=e268]:
+          - listitem [ref=e269]:
+            - text: ·
+            - link "Privacy policy" [ref=e271] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e272]:
+            - text: ·
+            - link "Refund policy" [ref=e274] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e275]:
+            - text: ·
+            - link "Terms of service" [ref=e277] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e278]:
+            - text: ·
+            - link "Contact information" [ref=e280] [cursor=pointer]:
+              - /url: /policies/contact-information
+          - listitem [ref=e281]:
+            - text: ·
+            - link "Shipping policy" [ref=e283] [cursor=pointer]:
+              - /url: /policies/shipping-policy
+          - listitem [ref=e284]:
+            - text: ·
+            - link "Cancellation policy" [ref=e286] [cursor=pointer]:
+              - /url: /policies/subscription-policy
+  - generic "Shopify online store chat" [ref=e287]:
+    - button "Chat 1" [ref=e289] [cursor=pointer]:
+      - img [ref=e290]
+      - generic [ref=e292]: Chat
+      - generic [ref=e293]: "1"

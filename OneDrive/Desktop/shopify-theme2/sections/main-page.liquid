@@ -14,14 +14,176 @@
   }
 {%- endstyle -%}
 
-<div class="page-width page-width--narrow section-{{ section.id }}-padding">
-  <h1 class="main-page-title page-title h0{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
-    {{ page.title | escape }}
-  </h1>
-  <div class="rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-    {{ page.content }}
+{%- if page.handle == 'wholesale' -%}
+  <section class="sobrew-page sobrew-page--wholesale section-{{ section.id }}-padding">
+    <div class="page-width">
+      <div class="sobrew-page__hero gradient">
+        <div class="sobrew-page__hero-copy{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+          <p class="sobrew-page__eyebrow">Wholesale coffee with purpose</p>
+          <h1 class="main-page-title page-title h0">Premium coffee for treatment centers, offices, hospitality, and recovery communities.</h1>
+          <div class="rte">
+            <p>
+              Sobrew wholesale keeps the offer simple: dependable coffee, flexible ordering, direct support, and a
+              mission your team can feel good about serving every day.
+            </p>
+          </div>
+          <div class="sobrew-page__actions">
+            <a href="/pages/contact" class="button button--primary">Request wholesale pricing</a>
+            <a href="mailto:hello@sobrew.com" class="button button--secondary">Email hello@sobrew.com</a>
+          </div>
+        </div>
+        <div class="sobrew-page__proof">
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Pricing</p>
+            <h2>Starting at $7 per pound</h2>
+            <p>Transparent wholesale pricing based on volume, delivery cadence, and what your team actually needs.</p>
+          </article>
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Flexibility</p>
+            <h2>20-lb cases to 200+ lbs</h2>
+            <p>From smaller recurring orders to scaled monthly supply, the ordering path is built to flex with you.</p>
+          </article>
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Credibility</p>
+            <h2>100% recovery-owned</h2>
+            <p>Every purchase supports a business with lived experience and a mission that is easy to stand behind.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="sobrew-page__section">
+        <div class="sobrew-page__section-heading">
+          <p class="sobrew-page__eyebrow">Who it is for</p>
+          <h2>Treatment centers, offices, hospitality, churches, and community spaces.</h2>
+          <p>
+            The Sobrew wholesale story matters most when you are serving groups, building community, or choosing a
+            brand that reflects your values without giving up product quality.
+          </p>
+        </div>
+        <div class="sobrew-page__grid sobrew-page__grid--four">
+          <article class="sobrew-page__card">
+            <h3>Treatment centers</h3>
+            <p>Mission alignment, easy repeat ordering, and a brand story that genuinely belongs in recovery spaces.</p>
+          </article>
+          <article class="sobrew-page__card">
+            <h3>Offices and co-working</h3>
+            <p>Reliable daily coffee for teams that want something more elevated than a commodity-office option.</p>
+          </article>
+          <article class="sobrew-page__card">
+            <h3>Hospitality and cafes</h3>
+            <p>Specialty-grade coffee with flexible format options, straightforward service, and an authentic cause hook.</p>
+          </article>
+          <article class="sobrew-page__card">
+            <h3>Community spaces</h3>
+            <p>Ideal for churches, nonprofits, and gathering spaces that want coffee with warmth, purpose, and quality.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="sobrew-page__section">
+        <div class="sobrew-page__section-heading">
+          <p class="sobrew-page__eyebrow">How ordering works</p>
+          <h2>Fast to understand. Easy to act on.</h2>
+        </div>
+        <div class="sobrew-page__grid sobrew-page__grid--three">
+          <article class="sobrew-page__card">
+            <p class="sobrew-page__step">01</p>
+            <h3>Tell us your volume.</h3>
+            <p>Share your monthly usage, team size, or location needs and we will recommend the cleanest fit.</p>
+          </article>
+          <article class="sobrew-page__card">
+            <p class="sobrew-page__step">02</p>
+            <h3>Choose the right setup.</h3>
+            <p>Whole bean, ground, recurring delivery, or custom support. We tailor the plan around your operation.</p>
+          </article>
+          <article class="sobrew-page__card">
+            <p class="sobrew-page__step">03</p>
+            <h3>Keep it on repeat.</h3>
+            <p>Once the fit is right, recurring supply becomes easy to manage with direct communication and steady service.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="sobrew-page__banner gradient">
+        <div>
+          <p class="sobrew-page__eyebrow">Why teams choose Sobrew</p>
+          <h2>Consistent coffee, grounded mission, low-friction service.</h2>
+          <p>
+            The best wholesale brands make the buying decision easier to defend internally. Sobrew does that with
+            product quality, ordering flexibility, and a story people remember.
+          </p>
+        </div>
+        <div class="sobrew-page__actions">
+          <a href="/pages/contact" class="button button--primary">Talk to Sobrew</a>
+          <a href="{{ routes.all_products_collection_url }}" class="button button--secondary">Shop retail first</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{%- elsif page.handle == 'how-we-walk-the-walk' -%}
+  <section class="sobrew-page sobrew-page--story section-{{ section.id }}-padding">
+    <div class="page-width">
+      <div class="sobrew-page__hero gradient">
+        <div class="sobrew-page__hero-copy{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+          <p class="sobrew-page__eyebrow">Our mission</p>
+          <h1 class="main-page-title page-title h0">Sobrew started with two childhood friends, a lot of coffee, and a second chance.</h1>
+          <div class="rte">
+            <p>
+              Recovery is not a side note in this brand. It is the reason Sobrew feels grounded, authentic, and worth
+              remembering. The mission matters because the coffee is good enough to earn a real place in your routine.
+            </p>
+          </div>
+          <div class="sobrew-page__actions">
+            <a href="{{ routes.all_products_collection_url }}" class="button button--primary">Shop coffee</a>
+            <a href="/pages/wholesale" class="button button--secondary">Wholesale</a>
+          </div>
+        </div>
+        <div class="sobrew-page__proof">
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Roots</p>
+            <h2>Born in Memphis</h2>
+            <p>Built from lived experience, friendship, and a belief that small daily rituals can hold real meaning.</p>
+          </article>
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Impact</p>
+            <h2>$1 per retail bag</h2>
+            <p>Supports Sobrew Impact Grants and helps keep the recovery mission tangible from purchase to impact.</p>
+          </article>
+          <article class="sobrew-page__proof-card">
+            <p class="sobrew-page__eyebrow">Standard</p>
+            <h2>Premium coffee first</h2>
+            <p>Sobrew works because it never asks shoppers to compromise on taste in order to buy into the mission.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="sobrew-page__story-body rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        {{ page.content }}
+      </div>
+
+      <div class="sobrew-page__banner gradient">
+        <div>
+          <p class="sobrew-page__eyebrow">What to do next</p>
+          <h2>Start with the bag that turns the story into a daily ritual.</h2>
+          <p>Fourth Dimension is the clearest place to begin if you want the product and the mission to land together.</p>
+        </div>
+        <div class="sobrew-page__actions">
+          <a href="/products/sobrew-fourth-dimension" class="button button--primary">Shop Fourth Dimension</a>
+          <a href="/pages/wholesale" class="button button--secondary">Bring Sobrew to your space</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{%- else -%}
+  <div class="page-width page-width--narrow section-{{ section.id }}-padding">
+    <h1 class="main-page-title page-title h0{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {{ page.title | escape }}
+    </h1>
+    <div class="rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      {{ page.content }}
+    </div>
   </div>
-</div>
+{%- endif -%}
 
 {% schema %}
 {

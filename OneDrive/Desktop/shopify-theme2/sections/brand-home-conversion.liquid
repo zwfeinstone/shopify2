@@ -1,0 +1,405 @@
+{%- liquid
+  assign featured_product = section.settings.product
+  assign product_summary = featured_product.description | strip_html | strip | truncatewords: 28
+  assign retail_url = section.settings.retail_link | default: routes.all_products_collection_url
+  assign mission_url = section.settings.mission_link
+  assign wholesale_url = section.settings.wholesale_link
+  assign featured_review_count = '11'
+-%}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="sobrew-home color-{{ section.settings.color_scheme }} section-{{ section.id }}-padding" id="shop">
+  <div class="page-width">
+    <div class="sobrew-home__hero gradient">
+      <div class="sobrew-home__hero-copy{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <p class="sobrew-home__eyebrow">Premium coffee with a purpose</p>
+        <h1 class="sobrew-home__title">Great coffee for your daily ritual. Real support for recovery behind every bag.</h1>
+        <div class="sobrew-home__body rte">
+          <p>
+            Sobrew is specialty-grade coffee built for smoother mornings and rooted in second chances. Start with
+            Fourth Dimension, keep it on rotation with Subscribe &amp; Save, and know that every retail bag helps fund
+            recovery support through Sobrew Impact Grants.
+          </p>
+        </div>
+        <div class="sobrew-home__actions">
+          <a href="{{ retail_url }}" class="button button--primary">
+            {{ section.settings.retail_label | escape }}
+          </a>
+          {%- if wholesale_url != blank -%}
+            <a href="{{ wholesale_url }}" class="button button--secondary">
+              {{ section.settings.wholesale_label | escape }}
+            </a>
+          {%- endif -%}
+        </div>
+        <ul class="sobrew-home__proof list-unstyled">
+          <li>11 five-star reviews and counting</li>
+          <li>Free shipping on orders $35+</li>
+          <li>Recovery-owned and mission-led</li>
+          <li>Subscribe and save 10%</li>
+        </ul>
+      </div>
+
+      <div class="sobrew-home__hero-media{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <div class="sobrew-home__feature-card">
+          <div class="sobrew-home__feature-media">
+            {%- if featured_product != blank and featured_product.featured_image != blank -%}
+              {{
+                featured_product.featured_image
+                | image_url: width: 1400
+                | image_tag:
+                  widths: '480, 720, 960, 1200, 1400',
+                  sizes: '(min-width: 990px) 38vw, 100vw',
+                  loading: 'eager',
+                  class: 'sobrew-home__feature-image'
+              }}
+            {%- else -%}
+              {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg sobrew-home__feature-image' }}
+            {%- endif -%}
+          </div>
+          <div class="sobrew-home__feature-copy">
+            <p class="sobrew-home__mini-label">Best seller</p>
+            <h2>{{ featured_product.title | default: shop.name }}</h2>
+            {%- if featured_product != blank -%}
+              <p class="sobrew-home__price">{{ featured_product.price | money }}</p>
+            {%- endif -%}
+            <p class="sobrew-home__summary">
+              Smooth medium roast with honey, dried fruit, and dark chocolate notes for mornings that need clarity,
+              comfort, and a little more intention.
+            </p>
+            <ul class="sobrew-home__chips list-unstyled">
+              <li>Whole bean</li>
+              <li>Ground</li>
+              <li>Auto-delivery available</li>
+            </ul>
+            {%- if featured_product != blank -%}
+              <a href="{{ featured_product.url }}" class="sobrew-home__text-link">Shop the featured roast</a>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <div class="sobrew-home__impact-card">
+          <p class="sobrew-home__mini-label">Why it matters</p>
+          <h3>Every bag keeps recovery in the story.</h3>
+          <p>
+            Sobrew started with two childhood friends, a lot of coffee, and a second chance. The coffee has to be good
+            enough to earn a place in your routine. The mission makes it meaningful to come back.
+          </p>
+          {%- if mission_url != blank -%}
+            <a href="{{ mission_url }}" class="sobrew-home__text-link">Read the mission</a>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+
+    <section class="sobrew-home__section sobrew-home__starter" aria-labelledby="sobrew-home-start">
+      <div class="sobrew-home__section-heading">
+        <p class="sobrew-home__eyebrow">Where to start</p>
+        <h2 id="sobrew-home-start">Make the first purchase easy.</h2>
+        <p>
+          The strongest retail path is simple: start with the signature roast, decide whether you want a one-time bag
+          or 10% off on repeat delivery, and get to checkout without second-guessing the choice.
+        </p>
+      </div>
+      <div class="sobrew-home__grid sobrew-home__grid--three">
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Best first bag</p>
+          <h3>Fourth Dimension</h3>
+          <p>{{ product_summary }}</p>
+          <a href="{{ featured_product.url | default: retail_url }}" class="sobrew-home__text-link">Shop best seller</a>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Subscribe and save</p>
+          <h3>Save 10% on repeat deliveries.</h3>
+          <p>
+            Choose the cadence that fits your routine, then skip or cancel anytime. It is the easiest way to keep good
+            coffee on hand without reordering every time.
+          </p>
+          <a href="{{ featured_product.url | default: retail_url }}" class="sobrew-home__text-link">See subscription options</a>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Giftable and easy</p>
+          <h3>Whole bean or ground, ready to share.</h3>
+          <p>
+            Sobrew is easy to buy for yourself, easy to send, and easy to feel good about. Orders over $35 ship free,
+            which makes stocking up even easier.
+          </p>
+          <a href="{{ retail_url }}" class="sobrew-home__text-link">Browse all coffee</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="sobrew-home__section" aria-labelledby="sobrew-home-why">
+      <div class="sobrew-home__section-heading">
+        <p class="sobrew-home__eyebrow">Why Sobrew</p>
+        <h2 id="sobrew-home-why">Built to convert on taste, trust, and emotional clarity.</h2>
+      </div>
+      <div class="sobrew-home__grid sobrew-home__grid--three">
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Premium first</p>
+          <h3>Smooth, everyday-drinking coffee.</h3>
+          <p>
+            The roast profile is approachable, giftable, and easy to come back to. You do not have to choose between
+            meaningful and genuinely good.
+          </p>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Mission as proof</p>
+          <h3>A brand with a reason to exist.</h3>
+          <p>
+            The recovery mission is not an add-on. It is what gives Sobrew more weight, more authenticity, and more
+            emotional pull than a generic coffee purchase.
+          </p>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Friction light</p>
+          <h3>Clear choices. Cleaner checkout path.</h3>
+          <p>
+            Whole bean or ground. One-time or subscribe. Strong review proof. Free-shipping reassurance. The buying
+            flow stays focused on saying yes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sobrew-home__section sobrew-home__mission" aria-labelledby="sobrew-home-mission">
+      <div class="sobrew-home__mission-copy">
+        <p class="sobrew-home__eyebrow">Our mission</p>
+        <h2 id="sobrew-home-mission">Hope belongs in the daily ritual.</h2>
+        <p>
+          Sobrew started with two childhood friends from Memphis who found their way back through recovery. Coffee was
+          already part of that world: a ritual, a meeting point, and a small source of comfort. Sobrew turns that
+          experience into something you can hold in your hands every morning.
+        </p>
+        <p>
+          When someone buys Sobrew, they are not just buying a bag of coffee. They are supporting a recovery-owned
+          business and helping fund treatment support through Sobrew Impact Grants.
+        </p>
+        {%- if mission_url != blank -%}
+          <a href="{{ mission_url }}" class="button button--secondary">Read our story</a>
+        {%- endif -%}
+      </div>
+      <div class="sobrew-home__mission-stats">
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Impact</p>
+          <h3>$1 from every retail bag</h3>
+          <p>Funds Sobrew Impact Grants and helps keep recovery support tangible, not abstract.</p>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Ownership</p>
+          <h3>100% recovery-owned</h3>
+          <p>The mission is credible because it comes from lived experience, not borrowed messaging.</p>
+        </article>
+        <article class="sobrew-home__panel">
+          <p class="sobrew-home__mini-label">Community</p>
+          <h3>Made to gather around</h3>
+          <p>Sobrew is for people in recovery, people who support recovery, and anyone who values a hopeful brand.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sobrew-home__section" id="reviews" aria-labelledby="sobrew-home-reviews">
+      <div class="sobrew-home__section-heading">
+        <p class="sobrew-home__eyebrow">Customer proof</p>
+        <h2 id="sobrew-home-reviews">Why people keep Sobrew on rotation.</h2>
+      </div>
+      <div class="sobrew-home__grid sobrew-home__grid--three">
+        <article class="sobrew-home__quote-card">
+          <p class="sobrew-home__quote">"Very smooth. We also love the mission of helping those in recovery."</p>
+          <p class="sobrew-home__quote-author">Melissa P.</p>
+        </article>
+        <article class="sobrew-home__quote-card">
+          <p class="sobrew-home__quote">"The perfect blend to start my day."</p>
+          <p class="sobrew-home__quote-author">Jaylene</p>
+        </article>
+        <article class="sobrew-home__quote-card">
+          <p class="sobrew-home__quote">"Great packaging. Gave as a gift. They loved it."</p>
+          <p class="sobrew-home__quote-author">Andria Hamilton</p>
+        </article>
+      </div>
+      <div class="sobrew-home__review-note">
+        <span>{{ featured_review_count }} reviews on {{ featured_product.title | default: 'the featured roast' }}</span>
+      </div>
+    </section>
+
+    <section class="sobrew-home__section sobrew-home__wholesale" aria-labelledby="sobrew-home-wholesale">
+      <div class="sobrew-home__section-heading">
+        <p class="sobrew-home__eyebrow">Wholesale</p>
+        <h2 id="sobrew-home-wholesale">Easy to discover. Clearly secondary to retail.</h2>
+        <p>
+          Sobrew wholesale is designed for treatment centers, offices, hospitality groups, churches, recovery
+          communities, and any business that wants premium coffee with a grounded mission behind it.
+        </p>
+      </div>
+      <div class="sobrew-home__grid sobrew-home__grid--two">
+        <article class="sobrew-home__panel">
+          <h3>Built for treatment centers, offices, and hospitality.</h3>
+          <p>
+            Flexible quantities, recurring delivery, direct support, and a story your team can stand behind.
+          </p>
+        </article>
+        <article class="sobrew-home__panel">
+          <h3>One clear action.</h3>
+          <p>
+            Wholesale buyers do not need to hunt for next steps. The dedicated page makes the offer, audience, and
+            contact path obvious immediately.
+          </p>
+        </article>
+      </div>
+      {%- if wholesale_url != blank -%}
+        <div class="sobrew-home__actions sobrew-home__actions--center">
+          <a href="{{ wholesale_url }}" class="button button--secondary">Explore wholesale</a>
+        </div>
+      {%- endif -%}
+    </section>
+
+    <section class="sobrew-home__section sobrew-home__faq" id="faq" aria-labelledby="sobrew-home-faq">
+      <div class="sobrew-home__section-heading">
+        <p class="sobrew-home__eyebrow">FAQ</p>
+        <h2 id="sobrew-home-faq">Questions shoppers ask before they buy.</h2>
+      </div>
+      <div class="sobrew-home__faq-list">
+        <details class="sobrew-home__faq-item" open>
+          <summary>What makes Sobrew different from another coffee brand?</summary>
+          <div class="rte">
+            <p>
+              Sobrew leads with the coffee and reinforces the purchase with a real recovery mission. The result is a
+              premium-feeling product with emotional weight, not a nonprofit-first experience that forgets to sell.
+            </p>
+          </div>
+        </details>
+        <details class="sobrew-home__faq-item">
+          <summary>What should I start with?</summary>
+          <div class="rte">
+            <p>
+              Start with Fourth Dimension. It is the current best seller, easy to drink daily, and available in whole
+              bean or ground.
+            </p>
+          </div>
+        </details>
+        <details class="sobrew-home__faq-item">
+          <summary>Do you offer subscriptions?</summary>
+          <div class="rte">
+            <p>
+              Yes. Subscribe and save 10%, choose the delivery frequency that fits your routine, and skip or cancel
+              anytime.
+            </p>
+          </div>
+        </details>
+        <details class="sobrew-home__faq-item">
+          <summary>How does my order support recovery?</summary>
+          <div class="rte">
+            <p>
+              Sobrew is recovery-owned, and $1 from every retail bag supports Sobrew Impact Grants and recovery-related
+              support efforts.
+            </p>
+          </div>
+        </details>
+      </div>
+      <div class="sobrew-home__final-cta gradient">
+        <div>
+          <p class="sobrew-home__eyebrow">Ready to buy</p>
+          <h2>Start with the bag people already come back for.</h2>
+        </div>
+        <div class="sobrew-home__actions">
+          <a href="{{ featured_product.url | default: retail_url }}" class="button button--primary">Shop Fourth Dimension</a>
+          {%- if mission_url != blank -%}
+            <a href="{{ mission_url }}" class="button button--secondary">See the mission</a>
+          {%- endif -%}
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brand Home Conversion",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Featured product"
+    },
+    {
+      "type": "text",
+      "id": "retail_label",
+      "label": "Retail button label",
+      "default": "Shop coffee"
+    },
+    {
+      "type": "url",
+      "id": "retail_link",
+      "label": "Retail button link"
+    },
+    {
+      "type": "url",
+      "id": "mission_link",
+      "label": "Mission link"
+    },
+    {
+      "type": "text",
+      "id": "wholesale_label",
+      "label": "Wholesale button label",
+      "default": "Wholesale"
+    },
+    {
+      "type": "url",
+      "id": "wholesale_link",
+      "label": "Wholesale link"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 44
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 48
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Home Conversion"
+    }
+  ]
+}
+{% endschema %}

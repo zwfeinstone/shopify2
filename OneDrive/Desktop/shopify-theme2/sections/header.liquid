@@ -190,6 +190,15 @@
       endif
     %}
 
+    <div class="header__quick-actions small-hide">
+      <a href="{{ routes.all_products_collection_url }}" class="header__shop-cta link focus-inset">
+        Shop coffee
+      </a>
+      <a href="/pages/wholesale" class="header__text-cta link focus-inset">
+        Wholesale
+      </a>
+    </div>
+
     {%- if section.settings.logo_position == 'middle-center' -%}
       {%- if request.page_type == 'index' -%}
         <h1 class="header__heading">
@@ -303,6 +312,16 @@
       </a>
     </div>
   </header>
+  <nav class="header-quick-links" aria-label="Sobrew shortcuts">
+    <div class="page-width header-quick-links__inner">
+      <a href="{{ routes.all_products_collection_url }}" class="header-quick-links__link">Shop</a>
+      <a href="/products/sobrew-fourth-dimension" class="header-quick-links__link">Best Sellers</a>
+      <a href="/products/sobrew-fourth-dimension" class="header-quick-links__link">Subscribe</a>
+      <a href="/pages/how-we-walk-the-walk" class="header-quick-links__link">Our Mission</a>
+      <a href="/pages/wholesale" class="header-quick-links__link">Wholesale</a>
+      <a href="/#faq" class="header-quick-links__link">FAQ</a>
+    </div>
+  </nav>
 </{{ header_tag }}>
 
 {%- if settings.cart_type == 'notification' -%}

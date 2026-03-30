@@ -1,0 +1,51 @@
+- generic [ref=e2]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - banner [ref=e8]:
+        - link "Sobrew" [ref=e10] [cursor=pointer]:
+          - /url: https://sobrew.com/?country=US
+      - main [ref=e11]:
+        - generic [ref=e12]:
+          - heading "Sign in" [level=1] [ref=e13]
+          - paragraph [ref=e15]: Sign in or create an account
+        - generic [ref=e17]:
+          - generic [ref=e20]:
+            - button "Continue with Shop" [ref=e21] [cursor=pointer]:
+              - generic [ref=e22]:
+                - text: Continue with
+                - img "Shop" [ref=e23]
+            - generic:
+              - img
+          - generic [ref=e29]:
+            - text: or
+            - separator
+        - generic [ref=e32]:
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - generic [ref=e37]:
+                - generic:
+                  - generic:
+                    - generic: Email
+                - textbox "Email" [active] [ref=e38]
+              - button "Continue" [ref=e39] [cursor=pointer]:
+                - generic: Continue
+              - generic [ref=e41]:
+                - generic [ref=e42]:
+                  - checkbox "Email me with news and offers" [ref=e43] [cursor=pointer]
+                  - generic:
+                    - generic:
+                      - img
+                - generic [ref=e44] [cursor=pointer]: Email me with news and offers
+            - paragraph [ref=e45]:
+              - text: By continuing, you agree to our
+              - button "Terms of service" [ref=e46] [cursor=pointer]:
+                - generic: Terms of service
+          - button [ref=e48] [cursor=pointer]: Submit
+    - contentinfo [ref=e49]:
+      - button "Privacy policy" [ref=e51] [cursor=pointer]:
+        - generic: Privacy policy
+  - generic [ref=e52]: externalNewWindow
+  - generic [ref=e53]: newWindow
+  - generic [ref=e54]: external
+  - status [ref=e55]
+  - alert [ref=e56]

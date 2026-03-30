@@ -1,0 +1,384 @@
+{%- liquid
+  assign hero_product = section.settings.product
+  assign hero_image = section.settings.image
+
+  if hero_image == blank and hero_product != blank and hero_product.featured_media != blank
+    assign hero_image = hero_product.featured_media.preview_image
+  endif
+
+  assign has_features = false
+  assign has_metrics = false
+
+  for block in section.blocks
+    if block.type == 'feature' and block.settings.text != blank
+      assign has_features = true
+    endif
+
+    if block.type == 'metric' and block.settings.value != blank
+      assign has_metrics = true
+    endif
+  endfor
+
+  assign product_summary = section.settings.product_summary | strip
+  if product_summary == blank and hero_product != blank
+    assign product_summary = hero_product.description | strip_html | strip | truncatewords: 28
+  endif
+-%}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="brand-home-hero color-{{ section.settings.color_scheme }} section-{{ section.id }}-padding">
+  <div class="page-width">
+    <div class="brand-home-hero__shell gradient">
+      <div class="brand-home-hero__content{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="brand-home-hero__eyebrow">
+            {{ section.settings.eyebrow }}
+          </p>
+        {%- endif -%}
+
+        {%- if section.settings.heading != blank -%}
+          <h1 class="brand-home-hero__title">
+            {{ section.settings.heading }}
+          </h1>
+        {%- endif -%}
+
+        {%- if section.settings.text != blank -%}
+          <div class="brand-home-hero__text rte">
+            {{ section.settings.text }}
+          </div>
+        {%- endif -%}
+
+        {%- if section.settings.primary_button_label != blank or section.settings.secondary_button_label != blank -%}
+          <div class="brand-home-hero__actions">
+            {%- if section.settings.primary_button_label != blank -%}
+              <a
+                {% if section.settings.primary_button_link == blank %}
+                  role="link" aria-disabled="true"
+                {% else %}
+                  href="{{ section.settings.primary_button_link }}"
+                {% endif %}
+                class="button button--primary"
+              >
+                {{ section.settings.primary_button_label | escape }}
+              </a>
+            {%- endif -%}
+
+            {%- if section.settings.secondary_button_label != blank -%}
+              <a
+                {% if section.settings.secondary_button_link == blank %}
+                  role="link" aria-disabled="true"
+                {% else %}
+                  href="{{ section.settings.secondary_button_link }}"
+                {% endif %}
+                class="button button--secondary"
+              >
+                {{ section.settings.secondary_button_label | escape }}
+              </a>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- if has_features -%}
+          <ul class="brand-home-hero__features list-unstyled">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'feature' and block.settings.text != blank -%}
+                <li class="brand-home-hero__feature" {{ block.shopify_attributes }}>
+                  {{ block.settings.text }}
+                </li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+
+        {%- if has_metrics -%}
+          <div class="brand-home-hero__metrics">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'metric' and block.settings.value != blank -%}
+                <article class="brand-home-hero__metric" {{ block.shopify_attributes }}>
+                  <p class="brand-home-hero__metric-value">{{ block.settings.value }}</p>
+                  {%- if block.settings.label != blank -%}
+                    <p class="brand-home-hero__metric-label">{{ block.settings.label }}</p>
+                  {%- endif -%}
+                </article>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+
+      <div class="brand-home-hero__visual{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <div class="brand-home-hero__frame">
+          <div class="brand-home-hero__media-shell">
+            <div class="brand-home-hero__media">
+              {%- if hero_image != blank -%}
+                {{
+                  hero_image
+                  | image_url: width: 1600
+                  | image_tag:
+                    widths: '480, 720, 960, 1200, 1440, 1600',
+                    sizes: '(min-width: 990px) 42vw, 100vw',
+                    class: 'brand-home-hero__image',
+                    loading: 'eager'
+                }}
+              {%- elsif hero_product != blank and hero_product.featured_image != blank -%}
+                {{
+                  hero_product.featured_image
+                  | image_url: width: 1600
+                  | image_tag:
+                    widths: '480, 720, 960, 1200, 1440, 1600',
+                    sizes: '(min-width: 990px) 42vw, 100vw',
+                    class: 'brand-home-hero__image',
+                    loading: 'eager'
+                }}
+              {%- else -%}
+                {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg brand-home-hero__placeholder' }}
+              {%- endif -%}
+            </div>
+
+            {%- if section.settings.quote != blank -%}
+              <div class="brand-home-hero__quote">
+                <p class="brand-home-hero__quote-text">{{ section.settings.quote }}</p>
+                {%- if section.settings.quote_attribution != blank -%}
+                  <p class="brand-home-hero__quote-attribution">{{ section.settings.quote_attribution }}</p>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          </div>
+
+          <div class="brand-home-hero__meta">
+            <div class="brand-home-hero__product-card">
+              {%- if section.settings.product_label != blank -%}
+                <p class="brand-home-hero__product-label">{{ section.settings.product_label }}</p>
+              {%- endif -%}
+
+              {%- if hero_product != blank -%}
+                <h2 class="brand-home-hero__product-title">{{ hero_product.title }}</h2>
+                <p class="brand-home-hero__product-price">{{ hero_product.price | money }}</p>
+              {%- else -%}
+                <h2 class="brand-home-hero__product-title">{{ shop.name }}</h2>
+              {%- endif -%}
+
+              {%- if product_summary != blank -%}
+                <p class="brand-home-hero__product-summary">{{ product_summary }}</p>
+              {%- endif -%}
+
+              {%- if hero_product != blank -%}
+                <a href="{{ hero_product.url }}" class="brand-home-hero__product-link">
+                  Shop the featured roast
+                </a>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brand Home Hero",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Featured product"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Hero image override"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Specialty coffee with a purpose"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Funding recovery, one cup at a time."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>A calmer, more premium storefront helps your mission land faster and makes the buying path feel clean from first impression to checkout.</p>"
+    },
+    {
+      "type": "text",
+      "id": "primary_button_label",
+      "label": "Primary button label",
+      "default": "Shop the feature"
+    },
+    {
+      "type": "url",
+      "id": "primary_button_link",
+      "label": "Primary button link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_button_label",
+      "label": "Secondary button label",
+      "default": "Read the mission"
+    },
+    {
+      "type": "url",
+      "id": "secondary_button_link",
+      "label": "Secondary button link"
+    },
+    {
+      "type": "text",
+      "id": "product_label",
+      "label": "Product card label",
+      "default": "Featured roast"
+    },
+    {
+      "type": "textarea",
+      "id": "product_summary",
+      "label": "Product summary override"
+    },
+    {
+      "type": "textarea",
+      "id": "quote",
+      "label": "Quote",
+      "default": "A better coffee ritual can still feel warm, grounded, and human."
+    },
+    {
+      "type": "text",
+      "id": "quote_attribution",
+      "label": "Quote attribution",
+      "default": "Sobrew"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "metric",
+      "name": "Highlight",
+      "settings": [
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value",
+          "default": "Recovery"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Purpose stays at the center of the brand."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Feature pill",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Free shipping on orders $35+"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Home Hero",
+      "blocks": [
+        {
+          "type": "metric",
+          "settings": {
+            "value": "Recovery",
+            "label": "Purpose stays at the center of the brand."
+          }
+        },
+        {
+          "type": "metric",
+          "settings": {
+            "value": "Coffee",
+            "label": "The featured roast leads the experience clearly."
+          }
+        },
+        {
+          "type": "metric",
+          "settings": {
+            "value": "Community",
+            "label": "The storefront feels warmer, calmer, and easier to trust."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Free shipping on orders $35+"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Purpose-led coffee brand"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Clean, trust-first checkout"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

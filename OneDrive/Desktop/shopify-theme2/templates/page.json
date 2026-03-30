@@ -15,37 +15,9 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
-    },
-    "rich_text_c6MTbD": {
-      "type": "rich-text",
-      "blocks": {
-        "button_Hnie94": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop Now and Make a Difference",
-            "button_link": "shopify://collections/all",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "button_Hnie94"
-      ],
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
     }
   },
   "order": [
-    "main",
-    "rich_text_c6MTbD"
+    "main"
   ]
 }

@@ -1,0 +1,23 @@
+[    2956ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    3004ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    3012ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_widget/2.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    2961ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    6964ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    6966ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_notification/1.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    8279ms] [ERROR] [No session found in local storage, creating new session:, a14a9822-1774842235855-651876] @ https://sobrew.com/web-pixels/strict/app/web-pixel-1404535028@cd2c2b87cc0c0932ea73d93c635bbda2.js:0
+[    8283ms] Error: Visitor ID not set
+    at R.getVisitorId (https://sobrew.com/web-pixels/strict/app/web-pixel-1404535028@cd2c2b87cc0c0932ea73d93c635bbda2.js:2:30109)
+    at https://sobrew.com/web-pixels/strict/app/web-pixel-1404535028@cd2c2b87cc0c0932ea73d93c635bbda2.js:2:48533
+    at Object.call (https://sobrew.com/cdn/wpm/s7c8c5e2bw53b42974p3bbc26b0m99f6ce5dm.js:1:54259)
+    at h (https://sobrew.com/cdn/wpm/s7c8c5e2bw53b42974p3bbc26b0m99f6ce5dm.js:1:72276)

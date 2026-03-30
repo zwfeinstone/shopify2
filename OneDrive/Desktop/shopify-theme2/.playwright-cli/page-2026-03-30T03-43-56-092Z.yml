@@ -1,0 +1,231 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - region "Announcement" [ref=e6]:
+    - paragraph [ref=e7]: Free shipping on orders $35+ | Subscribe & save 10% | $1 per retail bag funds Sobrew Impact Grants
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Sobrew" [ref=e11] [cursor=pointer]:
+        - /url: /
+        - img "Sobrew" [ref=e13]
+      - navigation [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Home" [ref=e17] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e18]: Home
+          - listitem [ref=e19]:
+            - link "Our Story" [ref=e20] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+              - generic [ref=e21]: Our Story
+          - listitem [ref=e22]:
+            - link "Meet the Team" [ref=e23] [cursor=pointer]:
+              - /url: /pages/meet-the-team
+              - generic [ref=e24]: Meet the Team
+          - listitem [ref=e25]:
+            - link "Wholesale" [ref=e26] [cursor=pointer]:
+              - /url: /pages/wholesale
+              - generic [ref=e27]: Wholesale
+          - listitem [ref=e28]:
+            - link "Contact" [ref=e29] [cursor=pointer]:
+              - /url: /pages/contact
+              - generic [ref=e30]: Contact
+      - generic [ref=e31]:
+        - link "Shop coffee" [ref=e32] [cursor=pointer]:
+          - /url: /collections/all
+        - link "Wholesale" [ref=e33] [cursor=pointer]:
+          - /url: /pages/wholesale
+      - generic [ref=e34]:
+        - group [ref=e36]:
+          - button "Search" [ref=e37] [cursor=pointer]:
+            - img [ref=e40]
+        - link "Log in" [ref=e42] [cursor=pointer]:
+          - /url: https://sobrew.com/customer_authentication/redirect?locale=en&region_country=US
+          - img [ref=e44]
+          - generic [ref=e46]: Log in
+        - link "Cart" [ref=e47] [cursor=pointer]:
+          - /url: /cart
+          - img [ref=e49]
+          - generic [ref=e51]: Cart
+    - navigation "Sobrew shortcuts" [ref=e52]:
+      - generic [ref=e53]:
+        - link "Shop" [ref=e54] [cursor=pointer]:
+          - /url: /collections/all
+        - link "Best Sellers" [ref=e55] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+        - link "Subscribe" [ref=e56] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+        - link "Our Mission" [ref=e57] [cursor=pointer]:
+          - /url: /pages/how-we-walk-the-walk
+        - link "Wholesale" [ref=e58] [cursor=pointer]:
+          - /url: /pages/wholesale
+        - link "FAQ" [ref=e59] [cursor=pointer]:
+          - /url: /#faq
+  - main [ref=e60]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - paragraph [ref=e65]: Shop coffee
+        - 'heading "Collection: Coffee that tastes good and does good." [level=1] [ref=e66]':
+          - generic [ref=e67]: "Collection:"
+          - text: Coffee that tastes good and does good.
+        - paragraph [ref=e69]: Start with the best seller, keep the path simple, and choose the bag that is easiest to say yes to.
+        - generic [ref=e70]:
+          - link "Shop best seller" [ref=e71] [cursor=pointer]:
+            - /url: /products/sobrew-fourth-dimension
+          - link "Our mission" [ref=e72] [cursor=pointer]:
+            - /url: /pages/how-we-walk-the-walk
+        - list [ref=e73]:
+          - listitem [ref=e74]: Free shipping on orders $35+
+          - listitem [ref=e75]: Recovery-owned business
+          - listitem [ref=e76]: Subscribe & save available
+      - generic [ref=e77]:
+        - img "Sobrew Fourth Dimension" [ref=e79]
+        - generic [ref=e80]:
+          - paragraph [ref=e81]: Where to start
+          - heading "Sobrew Fourth Dimension" [level=2] [ref=e82]
+          - paragraph [ref=e83]: $20.00
+          - paragraph [ref=e84]: Fourth Dimension is a bold, and smooth roast that honors and supports our journey. This coffee was made to be...
+          - link "View the featured roast" [ref=e85] [cursor=pointer]:
+            - /url: /products/sobrew-fourth-dimension
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - paragraph [ref=e91]: Start here
+          - heading "Start with Sobrew Fourth Dimension." [level=2] [ref=e92]
+          - paragraph [ref=e93]: Smooth, balanced, and built for repeat buying. Whole bean or ground, with subscription available for a lower-friction reorder path.
+        - link "View best seller" [ref=e95] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+      - list [ref=e98]:
+        - listitem [ref=e99]:
+          - generic [ref=e101]:
+            - img "Sobrew Fourth Dimension" [ref=e105]
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Best seller
+                  - generic [ref=e111]: Supports recovery
+                - heading "Sobrew Fourth Dimension" [level=3] [ref=e112]:
+                  - link "Sobrew Fourth Dimension" [ref=e113] [cursor=pointer]:
+                    - /url: /products/sobrew-fourth-dimension
+                - generic [ref=e114]:
+                  - paragraph [ref=e115]: Fourth Dimension is a bold, and smooth roast that honors and supports our journey. This coffee was made...
+                  - paragraph [ref=e116]: Whole Bean 12 oz / Ground 12 oz
+                  - generic [ref=e119]:
+                    - generic [ref=e120]: Regular price
+                    - generic [ref=e121]: $20.00 USD
+                  - paragraph [ref=e122]: Subscribe and save 10%
+              - button "Choose options Sobrew Fourth Dimension" [ref=e125] [cursor=pointer]: Choose options
+  - generic [ref=e128]:
+    - heading "Join the Sobrew list" [level=2] [ref=e129]
+    - paragraph [ref=e131]: Get new roasts, launches, and recovery-minded updates delivered with a little more intention.
+    - generic [ref=e135]:
+      - textbox "Email" [ref=e136]
+      - generic: Email
+      - button "Subscribe" [ref=e137] [cursor=pointer]:
+        - img [ref=e139]
+  - contentinfo [ref=e142]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - heading "Sobrew" [level=2] [ref=e146]
+        - paragraph [ref=e148]: Premium coffee for the daily ritual, built by a recovery-owned brand that puts second chances and great taste in the same bag.
+      - generic [ref=e149]:
+        - heading "Explore" [level=2] [ref=e150]
+        - list [ref=e151]:
+          - listitem [ref=e152]:
+            - link "Home" [ref=e153] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e154]:
+            - link "Our Story" [ref=e155] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+          - listitem [ref=e156]:
+            - link "Meet the Team" [ref=e157] [cursor=pointer]:
+              - /url: /pages/meet-the-team
+          - listitem [ref=e158]:
+            - link "Wholesale" [ref=e159] [cursor=pointer]:
+              - /url: /pages/wholesale
+          - listitem [ref=e160]:
+            - link "Contact" [ref=e161] [cursor=pointer]:
+              - /url: /pages/contact
+      - generic [ref=e162]:
+        - heading "Need help?" [level=2] [ref=e163]
+        - paragraph [ref=e165]: Questions about orders, subscriptions, gifting, or wholesale? Reach out and we will help you find the right next step.
+    - generic [ref=e166]:
+      - generic [ref=e169]:
+        - generic [ref=e170]: Payment methods
+        - list [ref=e171]:
+          - listitem [ref=e172]:
+            - img "American Express" [ref=e173]
+          - listitem [ref=e182]:
+            - img "Apple Pay" [ref=e183]
+          - listitem [ref=e194]:
+            - img "Diners Club" [ref=e195]
+          - listitem [ref=e199]:
+            - img "Discover" [ref=e200]
+          - listitem [ref=e209]:
+            - img "Google Pay" [ref=e210]
+          - listitem [ref=e218]:
+            - img "Mastercard" [ref=e219]
+          - listitem [ref=e225]:
+            - img "PayPal" [ref=e226]
+          - listitem [ref=e232]:
+            - img "Shop Pay" [ref=e233]
+          - listitem [ref=e237]:
+            - img "Visa" [ref=e238]
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - text: © 2026,
+          - link "Sobrew" [ref=e245] [cursor=pointer]:
+            - /url: /
+        - link "Powered by Shopify" [ref=e247] [cursor=pointer]:
+          - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - list [ref=e248]:
+          - listitem [ref=e249]:
+            - text: ·
+            - link "Privacy policy" [ref=e251] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e252]:
+            - text: ·
+            - link "Refund policy" [ref=e254] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e255]:
+            - text: ·
+            - link "Terms of service" [ref=e257] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e258]:
+            - text: ·
+            - link "Contact information" [ref=e260] [cursor=pointer]:
+              - /url: /policies/contact-information
+          - listitem [ref=e261]:
+            - text: ·
+            - link "Shipping policy" [ref=e263] [cursor=pointer]:
+              - /url: /policies/shipping-policy
+          - listitem [ref=e264]:
+            - text: ·
+            - link "Cancellation policy" [ref=e266] [cursor=pointer]:
+              - /url: /policies/subscription-policy
+  - iframe [ref=e268]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/a7mxi8-x1
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: Development (5c47fb-LAPTOP-OBV9F51F)
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - img [ref=f2e39]
+            - generic [ref=f2e41]: Copy link
+  - generic "Shopify online store chat" [ref=e269]:
+    - button "Chat 1" [ref=e275] [cursor=pointer]:
+      - img [ref=e276]
+      - generic [ref=e278]: Chat
+      - generic [ref=e279]: "1"

@@ -24,6 +24,18 @@
 >
   <div class="page-width">
     <div class="cart__footer isolate section-{{ section.id }}-padding">
+      <div class="sobrew-cart-summary">
+        <div class="sobrew-cart-summary__copy">
+          <p class="sobrew-cart-intro__eyebrow">Checkout with confidence</p>
+          <h2>Clear totals, low friction, and a mission worth following through on.</h2>
+          <ul class="sobrew-cart-summary__list list-unstyled">
+            <li>Free shipping on orders $35+</li>
+            <li>Subscribe and save 10%, with skip or cancel anytime</li>
+            <li>Direct support if you need help with your order</li>
+          </ul>
+        </div>
+      </div>
+
       {%- if settings.show_cart_note -%}
         <cart-note class="cart__note field">
           <label for="Cart-note">{{ 'sections.cart.note' | t }}</label>

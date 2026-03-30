@@ -38,8 +38,21 @@
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }}">
   {%- paginate collection.products by section.settings.products_per_page -%}
+    {%- liquid
+      assign featured_product = collection.products.first
+      assign show_filters = false
+      assign show_sorting = false
+
+      if section.settings.enable_filtering and collection.filters.size > 0 and collection.products_count > 4
+        assign show_filters = true
+      endif
+
+      if section.settings.enable_sorting and collection.products_count > 1
+        assign show_sorting = true
+      endif
+    -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
-    {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
+    {%- if show_sorting and section.settings.filter_type == 'vertical' -%}
       <facet-filters-form class="facets facets-vertical-sort page-width small-hide">
         <form class="facets-vertical-form" id="FacetSortForm">
           <div class="facet-filters sorting caption">
@@ -100,17 +113,43 @@
     <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
       {{ 'component-facets.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
-      {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
+      <div class="page-width sobrew-collection-intro">
+        <div>
+          <p class="sobrew-collection-intro__eyebrow">Start here</p>
+          <h2>
+            {%- if featured_product != blank -%}
+              Start with {{ featured_product.title }}.
+            {%- else -%}
+              Browse the Sobrew lineup.
+            {%- endif -%}
+          </h2>
+          <p>
+            {%- if featured_product != blank -%}
+              Smooth, balanced, and built for repeat buying. Whole bean or ground, with subscription available for a
+              lower-friction reorder path.
+            {%- else -%}
+              Choose the roast that fits your routine, then keep it simple from add-to-cart through checkout.
+            {%- endif -%}
+          </p>
+        </div>
+        {%- if featured_product != blank -%}
+          <div class="sobrew-collection-intro__actions">
+            <a href="{{ featured_product.url }}" class="button button--secondary">View best seller</a>
+          </div>
+        {%- endif -%}
+      </div>
+
+      {%- if show_filters or show_sorting -%}
         <aside
           aria-labelledby="verticalTitle"
-          class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+          class="facets-wrapper{% unless show_filters %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
           id="main-collection-filters"
           data-id="{{ section.id }}"
         >
           {% render 'facets',
             results: collection,
-            enable_filtering: section.settings.enable_filtering,
-            enable_sorting: section.settings.enable_sorting,
+            enable_filtering: show_filters,
+            enable_sorting: show_sorting,
             filter_type: section.settings.filter_type,
             paginate: paginate
           %}

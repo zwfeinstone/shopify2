@@ -1,0 +1,326 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - region "Announcement" [ref=e6]:
+    - paragraph [ref=e7]: Free shipping on orders $35+ | Subscribe & save 10% | $1 per retail bag funds Sobrew Impact Grants
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - heading "Sobrew" [level=1] [ref=e11]:
+        - link "Sobrew" [ref=e12] [cursor=pointer]:
+          - /url: /
+          - img "Sobrew" [ref=e14]
+      - navigation [ref=e15]:
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Home" [ref=e18] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e19]: Home
+          - listitem [ref=e20]:
+            - link "Our Story" [ref=e21] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+              - generic [ref=e22]: Our Story
+          - listitem [ref=e23]:
+            - link "Meet the Team" [ref=e24] [cursor=pointer]:
+              - /url: /pages/meet-the-team
+              - generic [ref=e25]: Meet the Team
+          - listitem [ref=e26]:
+            - link "Wholesale" [ref=e27] [cursor=pointer]:
+              - /url: /pages/wholesale
+              - generic [ref=e28]: Wholesale
+          - listitem [ref=e29]:
+            - link "Contact" [ref=e30] [cursor=pointer]:
+              - /url: /pages/contact
+              - generic [ref=e31]: Contact
+      - generic [ref=e32]:
+        - link "Shop coffee" [ref=e33] [cursor=pointer]:
+          - /url: /collections/all
+        - link "Wholesale" [ref=e34] [cursor=pointer]:
+          - /url: /pages/wholesale
+      - generic [ref=e35]:
+        - group [ref=e37]:
+          - button "Search" [ref=e38] [cursor=pointer]:
+            - img [ref=e41]
+        - link "Log in" [ref=e43] [cursor=pointer]:
+          - /url: https://sobrew.com/customer_authentication/redirect?locale=en&region_country=US
+          - img [ref=e45]
+          - generic [ref=e47]: Log in
+        - link "Cart" [ref=e48] [cursor=pointer]:
+          - /url: /cart
+          - img [ref=e50]
+          - generic [ref=e52]: Cart
+    - navigation "Sobrew shortcuts" [ref=e53]:
+      - generic [ref=e54]:
+        - link "Shop" [ref=e55] [cursor=pointer]:
+          - /url: /collections/all
+        - link "Best Sellers" [ref=e56] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+        - link "Subscribe" [ref=e57] [cursor=pointer]:
+          - /url: /products/sobrew-fourth-dimension
+        - link "Our Mission" [ref=e58] [cursor=pointer]:
+          - /url: /pages/how-we-walk-the-walk
+        - link "Wholesale" [ref=e59] [cursor=pointer]:
+          - /url: /pages/wholesale
+        - link "FAQ" [ref=e60] [cursor=pointer]:
+          - /url: /#faq
+  - main [ref=e61]:
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - paragraph [ref=e67]: Premium coffee with a purpose
+          - heading "Great coffee for your daily ritual. Real support for recovery behind every bag." [level=1] [ref=e68]
+          - paragraph [ref=e70]: Sobrew is specialty-grade coffee built for smoother mornings and rooted in second chances. Start with Fourth Dimension, keep it on rotation with Subscribe & Save, and know that every retail bag helps fund recovery support through Sobrew Impact Grants.
+          - generic [ref=e71]:
+            - link "Shop coffee" [ref=e72] [cursor=pointer]:
+              - /url: /collections/all
+            - link "Wholesale" [ref=e73] [cursor=pointer]:
+              - /url: /pages/wholesale
+          - list [ref=e74]:
+            - listitem [ref=e75]: 11 five-star reviews and counting
+            - listitem [ref=e76]: Free shipping on orders $35+
+            - listitem [ref=e77]: Recovery-owned and mission-led
+            - listitem [ref=e78]: Subscribe and save 10%
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - img "Sobrew Fourth Dimension" [ref=e82]
+            - generic [ref=e83]:
+              - paragraph [ref=e84]: Best seller
+              - heading "Sobrew Fourth Dimension" [level=2] [ref=e85]
+              - paragraph [ref=e86]: $20.00
+              - paragraph [ref=e87]: Smooth medium roast with honey, dried fruit, and dark chocolate notes for mornings that need clarity, comfort, and a little more intention.
+              - list [ref=e88]:
+                - listitem [ref=e89]: Whole bean
+                - listitem [ref=e90]: Ground
+                - listitem [ref=e91]: Auto-delivery available
+              - link "Shop the featured roast" [ref=e92] [cursor=pointer]:
+                - /url: /products/sobrew-fourth-dimension
+          - generic [ref=e93]:
+            - paragraph [ref=e94]: Why it matters
+            - heading "Every bag keeps recovery in the story." [level=3] [ref=e95]
+            - paragraph [ref=e96]: Sobrew started with two childhood friends, a lot of coffee, and a second chance. The coffee has to be good enough to earn a place in your routine. The mission makes it meaningful to come back.
+            - link "Read the mission" [ref=e97] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+      - region "Make the first purchase easy." [ref=e98]:
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: Where to start
+          - heading "Make the first purchase easy." [level=2] [ref=e101]
+          - paragraph [ref=e102]: "The strongest retail path is simple: start with the signature roast, decide whether you want a one-time bag or 10% off on repeat delivery, and get to checkout without second-guessing the choice."
+        - generic [ref=e103]:
+          - article [ref=e104]:
+            - paragraph [ref=e105]: Best first bag
+            - heading "Fourth Dimension" [level=3] [ref=e106]
+            - paragraph [ref=e107]: Fourth Dimension is a bold, and smooth roast that honors and supports our journey. This coffee was made to be your perfect companion. Every bag supports addiction and mental...
+            - link "Shop best seller" [ref=e108] [cursor=pointer]:
+              - /url: /products/sobrew-fourth-dimension
+          - article [ref=e109]:
+            - paragraph [ref=e110]: Subscribe and save
+            - heading "Save 10% on repeat deliveries." [level=3] [ref=e111]
+            - paragraph [ref=e112]: Choose the cadence that fits your routine, then skip or cancel anytime. It is the easiest way to keep good coffee on hand without reordering every time.
+            - link "See subscription options" [ref=e113] [cursor=pointer]:
+              - /url: /products/sobrew-fourth-dimension
+          - article [ref=e114]:
+            - paragraph [ref=e115]: Giftable and easy
+            - heading "Whole bean or ground, ready to share." [level=3] [ref=e116]
+            - paragraph [ref=e117]: Sobrew is easy to buy for yourself, easy to send, and easy to feel good about. Orders over $35 ship free, which makes stocking up even easier.
+            - link "Browse all coffee" [ref=e118] [cursor=pointer]:
+              - /url: /collections/all
+      - region "Built to convert on taste, trust, and emotional clarity." [ref=e119]:
+        - generic [ref=e120]:
+          - paragraph [ref=e121]: Why Sobrew
+          - heading "Built to convert on taste, trust, and emotional clarity." [level=2] [ref=e122]
+        - generic [ref=e123]:
+          - article [ref=e124]:
+            - paragraph [ref=e125]: Premium first
+            - heading "Smooth, everyday-drinking coffee." [level=3] [ref=e126]
+            - paragraph [ref=e127]: The roast profile is approachable, giftable, and easy to come back to. You do not have to choose between meaningful and genuinely good.
+          - article [ref=e128]:
+            - paragraph [ref=e129]: Mission as proof
+            - heading "A brand with a reason to exist." [level=3] [ref=e130]
+            - paragraph [ref=e131]: The recovery mission is not an add-on. It is what gives Sobrew more weight, more authenticity, and more emotional pull than a generic coffee purchase.
+          - article [ref=e132]:
+            - paragraph [ref=e133]: Friction light
+            - heading "Clear choices. Cleaner checkout path." [level=3] [ref=e134]
+            - paragraph [ref=e135]: Whole bean or ground. One-time or subscribe. Strong review proof. Free-shipping reassurance. The buying flow stays focused on saying yes.
+      - region "Hope belongs in the daily ritual." [ref=e136]:
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: Our mission
+          - heading "Hope belongs in the daily ritual." [level=2] [ref=e139]
+          - paragraph [ref=e140]: "Sobrew started with two childhood friends from Memphis who found their way back through recovery. Coffee was already part of that world: a ritual, a meeting point, and a small source of comfort. Sobrew turns that experience into something you can hold in your hands every morning."
+          - paragraph [ref=e141]: When someone buys Sobrew, they are not just buying a bag of coffee. They are supporting a recovery-owned business and helping fund treatment support through Sobrew Impact Grants.
+          - link "Read our story" [ref=e142] [cursor=pointer]:
+            - /url: /pages/how-we-walk-the-walk
+        - generic [ref=e143]:
+          - article [ref=e144]:
+            - paragraph [ref=e145]: Impact
+            - heading "$1 from every retail bag" [level=3] [ref=e146]
+            - paragraph [ref=e147]: Funds Sobrew Impact Grants and helps keep recovery support tangible, not abstract.
+          - article [ref=e148]:
+            - paragraph [ref=e149]: Ownership
+            - heading "100% recovery-owned" [level=3] [ref=e150]
+            - paragraph [ref=e151]: The mission is credible because it comes from lived experience, not borrowed messaging.
+          - article [ref=e152]:
+            - paragraph [ref=e153]: Community
+            - heading "Made to gather around" [level=3] [ref=e154]
+            - paragraph [ref=e155]: Sobrew is for people in recovery, people who support recovery, and anyone who values a hopeful brand.
+      - region "Why people keep Sobrew on rotation." [ref=e156]:
+        - generic [ref=e157]:
+          - paragraph [ref=e158]: Customer proof
+          - heading "Why people keep Sobrew on rotation." [level=2] [ref=e159]
+        - generic [ref=e160]:
+          - article [ref=e161]:
+            - paragraph [ref=e162]: "\"Very smooth. We also love the mission of helping those in recovery.\""
+            - paragraph [ref=e163]: Melissa P.
+          - article [ref=e164]:
+            - paragraph [ref=e165]: "\"The perfect blend to start my day.\""
+            - paragraph [ref=e166]: Jaylene
+          - article [ref=e167]:
+            - paragraph [ref=e168]: "\"Great packaging. Gave as a gift. They loved it.\""
+            - paragraph [ref=e169]: Andria Hamilton
+        - generic [ref=e171]: 11 reviews on Sobrew Fourth Dimension
+      - region "Easy to discover. Clearly secondary to retail." [ref=e172]:
+        - generic [ref=e173]:
+          - paragraph [ref=e174]: Wholesale
+          - heading "Easy to discover. Clearly secondary to retail." [level=2] [ref=e175]
+          - paragraph [ref=e176]: Sobrew wholesale is designed for treatment centers, offices, hospitality groups, churches, recovery communities, and any business that wants premium coffee with a grounded mission behind it.
+        - generic [ref=e177]:
+          - article [ref=e178]:
+            - heading "Built for treatment centers, offices, and hospitality." [level=3] [ref=e179]
+            - paragraph [ref=e180]: Flexible quantities, recurring delivery, direct support, and a story your team can stand behind.
+          - article [ref=e181]:
+            - heading "One clear action." [level=3] [ref=e182]
+            - paragraph [ref=e183]: Wholesale buyers do not need to hunt for next steps. The dedicated page makes the offer, audience, and contact path obvious immediately.
+        - link "Explore wholesale" [ref=e185] [cursor=pointer]:
+          - /url: /pages/wholesale
+      - region "Questions shoppers ask before they buy." [ref=e186]:
+        - generic [ref=e187]:
+          - paragraph [ref=e188]: FAQ
+          - heading "Questions shoppers ask before they buy." [level=2] [ref=e189]
+        - generic [ref=e190]:
+          - group [ref=e191]:
+            - generic "What makes Sobrew different from another coffee brand?" [ref=e192] [cursor=pointer]
+            - paragraph [ref=e194]: Sobrew leads with the coffee and reinforces the purchase with a real recovery mission. The result is a premium-feeling product with emotional weight, not a nonprofit-first experience that forgets to sell.
+          - group [ref=e195]:
+            - generic "What should I start with?" [ref=e196] [cursor=pointer]
+          - group [ref=e197]:
+            - generic "Do you offer subscriptions?" [ref=e198] [cursor=pointer]
+          - group [ref=e199]:
+            - generic "How does my order support recovery?" [ref=e200] [cursor=pointer]
+        - generic [ref=e201]:
+          - generic [ref=e202]:
+            - paragraph [ref=e203]: Ready to buy
+            - heading "Start with the bag people already come back for." [level=2] [ref=e204]
+          - generic [ref=e205]:
+            - link "Shop Fourth Dimension" [ref=e206] [cursor=pointer]:
+              - /url: /products/sobrew-fourth-dimension
+            - link "See the mission" [ref=e207] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+  - generic [ref=e210]:
+    - heading "Join the Sobrew list" [level=2] [ref=e211]
+    - paragraph [ref=e213]: Get new roasts, launches, and recovery-minded updates delivered with a little more intention.
+    - generic [ref=e217]:
+      - textbox "Email" [ref=e218]
+      - generic: Email
+      - button "Subscribe" [ref=e219] [cursor=pointer]:
+        - img [ref=e221]
+  - contentinfo [ref=e224]:
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - heading "Sobrew" [level=2] [ref=e228]
+        - paragraph [ref=e230]: Premium coffee for the daily ritual, built by a recovery-owned brand that puts second chances and great taste in the same bag.
+      - generic [ref=e231]:
+        - heading "Explore" [level=2] [ref=e232]
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "Home" [ref=e235] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e236]:
+            - link "Our Story" [ref=e237] [cursor=pointer]:
+              - /url: /pages/how-we-walk-the-walk
+          - listitem [ref=e238]:
+            - link "Meet the Team" [ref=e239] [cursor=pointer]:
+              - /url: /pages/meet-the-team
+          - listitem [ref=e240]:
+            - link "Wholesale" [ref=e241] [cursor=pointer]:
+              - /url: /pages/wholesale
+          - listitem [ref=e242]:
+            - link "Contact" [ref=e243] [cursor=pointer]:
+              - /url: /pages/contact
+      - generic [ref=e244]:
+        - heading "Need help?" [level=2] [ref=e245]
+        - paragraph [ref=e247]: Questions about orders, subscriptions, gifting, or wholesale? Reach out and we will help you find the right next step.
+    - generic [ref=e248]:
+      - generic [ref=e251]:
+        - generic [ref=e252]: Payment methods
+        - list [ref=e253]:
+          - listitem [ref=e254]:
+            - img "American Express" [ref=e255]
+          - listitem [ref=e264]:
+            - img "Apple Pay" [ref=e265]
+          - listitem [ref=e276]:
+            - img "Diners Club" [ref=e277]
+          - listitem [ref=e281]:
+            - img "Discover" [ref=e282]
+          - listitem [ref=e291]:
+            - img "Google Pay" [ref=e292]
+          - listitem [ref=e300]:
+            - img "Mastercard" [ref=e301]
+          - listitem [ref=e307]:
+            - img "PayPal" [ref=e308]
+          - listitem [ref=e314]:
+            - img "Shop Pay" [ref=e315]
+          - listitem [ref=e319]:
+            - img "Visa" [ref=e320]
+      - generic [ref=e325]:
+        - generic [ref=e326]:
+          - text: © 2026,
+          - link "Sobrew" [ref=e327] [cursor=pointer]:
+            - /url: /
+        - link "Powered by Shopify" [ref=e329] [cursor=pointer]:
+          - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - list [ref=e330]:
+          - listitem [ref=e331]:
+            - text: ·
+            - link "Privacy policy" [ref=e333] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e334]:
+            - text: ·
+            - link "Refund policy" [ref=e336] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e337]:
+            - text: ·
+            - link "Terms of service" [ref=e339] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e340]:
+            - text: ·
+            - link "Contact information" [ref=e342] [cursor=pointer]:
+              - /url: /policies/contact-information
+          - listitem [ref=e343]:
+            - text: ·
+            - link "Shipping policy" [ref=e345] [cursor=pointer]:
+              - /url: /policies/shipping-policy
+          - listitem [ref=e346]:
+            - text: ·
+            - link "Cancellation policy" [ref=e348] [cursor=pointer]:
+              - /url: /policies/subscription-policy
+  - iframe [ref=e350]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/a7mxi8-x1
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: Development (5c47fb-LAPTOP-OBV9F51F)
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Copy link" [ref=f2e32] [cursor=pointer]:
+            - img [ref=f2e36]
+            - generic [ref=f2e38]: Copy link
+  - generic "Shopify online store chat" [ref=e351]:
+    - button "Chat" [ref=e353] [cursor=pointer]:
+      - img [ref=e354]
+      - generic [ref=e356]: Chat

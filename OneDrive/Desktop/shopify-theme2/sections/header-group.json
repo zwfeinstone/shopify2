@@ -14,20 +14,20 @@
     "header": {
       "type": "header",
       "settings": {
-        "logo_position": "top-center",
-        "mobile_logo_position": "center",
+        "logo_position": "middle-left",
+        "mobile_logo_position": "left",
         "menu": "main-menu",
         "menu_type_desktop": "dropdown",
-        "sticky_header_type": "none",
+        "sticky_header_type": "on-scroll-up",
         "show_line_separator": false,
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "menu_color_scheme": "scheme-1",
-        "enable_country_selector": true,
-        "enable_language_selector": true,
-        "enable_customer_avatar": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "enable_customer_avatar": false,
         "margin_bottom": 0,
-        "padding_top": 20,
-        "padding_bottom": 20
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     },
     "announcement_bar_MzEpig": {
@@ -36,7 +36,7 @@
         "announcement_xUea8h": {
           "type": "announcement",
           "settings": {
-            "text": "✨ Free Shipping on Orders $35+ ✨",
+            "text": "Free shipping on orders $35+ | Subscribe & save 10% | $1 per retail bag funds Sobrew Impact Grants",
             "link": ""
           }
         }
@@ -47,7 +47,7 @@
       "settings": {
         "auto_rotate": false,
         "change_slides_speed": 5,
-        "color_scheme": "",
+        "color_scheme": "scheme-4",
         "show_line_separator": true,
         "show_social": false,
         "enable_country_selector": false,
@@ -56,7 +56,7 @@
     }
   },
   "order": [
-    "header",
-    "announcement_bar_MzEpig"
+    "announcement_bar_MzEpig",
+    "header"
   ]
 }

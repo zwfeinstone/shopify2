@@ -25,13 +25,53 @@
 
 <script src="{{ 'quantity-popover.js' | asset_url }}" defer="defer"></script>
 
+{%- liquid
+  assign free_shipping_threshold = 3500
+  assign amount_to_free_shipping = free_shipping_threshold | minus: cart.total_price
+  assign shipping_progress = cart.total_price | times: 100 | divided_by: free_shipping_threshold
+
+  if shipping_progress > 100
+    assign shipping_progress = 100
+  endif
+-%}
+
 <cart-items class="gradient color-{{ section.settings.color_scheme }} isolate{% if cart == empty %} is-empty{% else %} section-{{ section.id }}-padding{% endif %}">
   <div class="page-width">
-    <div class="title-wrapper-with-link">
-      <h1 class="title title--primary">{{ 'sections.cart.title' | t }}</h1>
-      <a href="{{ routes.all_products_collection_url }}" class="underlined-link">
-        {{- 'general.continue_shopping' | t -}}
-      </a>
+    <div class="sobrew-cart-intro">
+      <div class="title-wrapper-with-link">
+        <h1 class="title title--primary">{{ 'sections.cart.title' | t }}</h1>
+        <a href="{{ routes.all_products_collection_url }}" class="underlined-link">
+          {{- 'general.continue_shopping' | t -}}
+        </a>
+      </div>
+      <div class="sobrew-cart-intro__card">
+        <p class="sobrew-cart-intro__eyebrow">Almost there</p>
+        {%- if cart == empty -%}
+          <h2>Your next bag can do more than wake you up.</h2>
+          <p>
+            Start with Fourth Dimension for a smooth, daily-drinking roast and unlock free shipping once your order
+            hits $35.
+          </p>
+          <a href="{{ routes.all_products_collection_url }}" class="button button--secondary">Shop coffee</a>
+        {%- else -%}
+          <h2>Coffee with a purpose, one step from checkout.</h2>
+          <p>
+            {%- if amount_to_free_shipping > 0 -%}
+              You are {{ amount_to_free_shipping | money }} away from free shipping.
+            {%- else -%}
+              You unlocked free shipping on this order.
+            {%- endif -%}
+          </p>
+          <div class="sobrew-cart-intro__progress">
+            <span class="sobrew-cart-intro__progress-bar" style="width: {{ shipping_progress }}%;"></span>
+          </div>
+        {%- endif -%}
+        <ul class="sobrew-cart-intro__trust list-unstyled">
+          <li>$1 per retail bag supports Sobrew Impact Grants</li>
+          <li>Secure checkout with Shop Pay available</li>
+          <li>Need help? <a href="/pages/contact">Contact Sobrew</a></li>
+        </ul>
+      </div>
     </div>
 
     <div class="cart__warnings">

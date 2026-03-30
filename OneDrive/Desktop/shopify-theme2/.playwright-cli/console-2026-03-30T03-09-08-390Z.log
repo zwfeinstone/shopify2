@@ -1,0 +1,23 @@
+[    1085ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://si878unecdpxoud3-74587570420.shopifypreview.com/web-pixels@7c8c5e2bw53b42974p3bbc26b0m99f6ce5d/custom/web-pixel-shopify-custom-pixel@0450/sandbox/modern/:0
+[    1092ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    1139ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    1488ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_notification/1.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    1169ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://si878unecdpxoud3-74587570420.shopifypreview.com/shopify_pay/accelerated_checkout:0
+[    1500ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_notification/1.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    1391ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors https://a7mxi8-x1.myshopify.com https://a7mxi8-x1.account.myshopify.com https://sobrew.com https://sobrewbeans.com https://www.sobrew.com https://shopify.com". The request has been blocked.
+ @ :0
+[    1485ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://si878unecdpxoud3-74587570420.shopifypreview.com/services/login_with_shop/authorize?analytics_context=loginWithShopPrequal&analytics_trace_id=4720df00-909a-4277-b270-2cccbf65e267&avoid_sdk_session=false&compact_layout=false&flow=prequal&flow_version=prequalAmount&hide_copy=true&locale=en&preact=true&prompt=login&redirect_uri=https%3A%2F%2Fsi878unecdpxoud3-74587570420.shopifypreview.com&require_verification=false&response_mode=web_message&response_type=id_token&scope=openid+email+profile&sign_up_enabled=false&target_origin=https%3A%2F%2Fsi878unecdpxoud3-74587570420.shopifypreview.com:0
+[    2087ms] [ERROR] Origin mismatch for message event MessageEvent @ https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:1
+[    2088ms] [ERROR] Origin mismatch for message event MessageEvent @ https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:1
+[    2148ms] [ERROR] Origin mismatch for message event MessageEvent @ https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:1
+[   28368ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=d7f40198-c005-4c45-b138-76925c09fac5&analytics_trace_id=c83c6c54-bbb5-4d2d-9c38-41a405eb0c20&flow=embed&flow_version=customer_accounts&target_origin=https%3A%2F%2Fshopify.com&storefront_domain=https%3A%2F%2Fsobrew.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0

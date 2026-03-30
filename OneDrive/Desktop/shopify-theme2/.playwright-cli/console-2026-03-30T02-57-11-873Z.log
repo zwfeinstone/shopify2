@@ -1,0 +1,18 @@
+[    1221ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    1224ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://monorail-edge.shopifysvc.com/v1/produce:0
+[    1380ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_notification/1.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    1384ms] Error: Error producing to the Monorail Edge. Response received: {"status":400,"message":"Schema validation error: [schema_id=shopify_chat_render_notification/1.0], [error=shop_id: no value provided for required field]"}
+    at new t (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:60539)
+    at e.<anonymous> (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:206571)
+    at https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39473
+    at Object.next (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:39578)
+    at a (https://cdn.shopify.com/extensions/aeb61bea-dfdd-41b5-9ccc-da025818f0a6/inbox-1260/assets/shopifyChatV1Widget.js:2:38296)
+[    1526ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    1560ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    4870ms] [WARNING] The resource https://pay.shopify.com/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://pay.shopify.com/pay/sdk-authorize?extend_buyer_identity_sdk=1&analytics_context=loginWithShopPrequal&analytics_trace_id=3bff15fd-dbcc-4c6e-96fe-27acc7b2e454&avoid_sdk_session=false&compact_layout=false&flow=prequal&flow_version=prequalAmount&hide_copy=true&locale=en&preact=true&prompt=login&redirect_uri=https%3A%2F%2Fsobrew.com%2Fservices%2Flogin_with_shop%2Fcallback&require_verification=false&response_mode=form_post&response_type=id_token&scope=openid+pay%3Asession_token+profile+shop%3Aaccount_uuid+email&sign_up_enabled=false&target_origin=https%3A%2F%2Fsobrew.com&client_id=d7f40198-c005-4c45-b138-76925c09fac5&nonce=Y-uM7yHM4d33_HVpmLsb-RYS&state=hWNAQhQnqty1WGvFUfNJYheb&storefront_domain=https%3A%2F%2Fsobrew.com&uniq_token=66bdb6d3-66f5-4d4c-8019-17bc6d9b156a&visit_token=45c3d6a2-c28f-4ade-8850-f3dff5c771fb&cross_domain_shopify=true:0

@@ -9,37 +9,85 @@
   }
 {%- endstyle -%}
 
-<div class="collection-hero{% if section.settings.show_collection_image and collection.image %} collection-hero--with-image{% endif %} color-{{ section.settings.color_scheme }} gradient">
-  <div class="collection-hero__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
-    <div class="collection-hero__text-wrapper">
+{%- liquid
+  assign featured_product = collection.products.first
+  assign hero_heading = 'Coffee that tastes good and does good.'
+  assign hero_text = 'Start with the best seller, keep the path simple, and choose the bag that is easiest to say yes to.'
+
+  if collection.handle != 'all'
+    assign hero_heading = collection.title | append: ' worth keeping on rotation.'
+    if collection.description != blank
+      assign hero_text = collection.description | strip_html
+    endif
+  endif
+-%}
+
+<div class="collection-hero color-{{ section.settings.color_scheme }} gradient">
+  <div class="collection-hero__inner page-width sobrew-collection-hero {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+    <div class="sobrew-collection-hero__copy">
+      <p class="sobrew-collection-hero__eyebrow">Shop coffee</p>
       <h1 class="collection-hero__title">
         <span class="visually-hidden">{{ 'sections.collection_template.title' | t }}: </span>
-        {{- collection.title | escape -}}
+        {{ hero_heading }}
       </h1>
 
-      {%- if section.settings.show_collection_description -%}
-        <div class="collection-hero__description rte">{{ collection.description }}</div>
-      {%- endif -%}
+      <div class="collection-hero__description rte">
+        <p>{{ hero_text }}</p>
+      </div>
+
+      <div class="sobrew-collection-hero__actions">
+        {%- if featured_product != blank -%}
+          <a href="{{ featured_product.url }}" class="button button--primary">Shop best seller</a>
+        {%- endif -%}
+        <a href="/pages/how-we-walk-the-walk" class="button button--secondary">Our mission</a>
+      </div>
+
+      <ul class="sobrew-collection-hero__proof list-unstyled">
+        <li>Free shipping on orders $35+</li>
+        <li>Recovery-owned business</li>
+        <li>Subscribe &amp; save available</li>
+      </ul>
     </div>
 
-    {%- if section.settings.show_collection_image and collection.image -%}
-      <div class="collection-hero__image-container media gradient">
-        <img
-          srcset="
-            {%- if collection.image.width >= 165 -%}{{ collection.image | image_url: width: 165 }} 165w,{%- endif -%}
-            {%- if collection.image.width >= 360 -%}{{ collection.image | image_url: width: 360 }} 360w,{%- endif -%}
-            {%- if collection.image.width >= 535 -%}{{ collection.image | image_url: width: 535 }} 535w,{%- endif -%}
-            {%- if collection.image.width >= 750 -%}{{ collection.image | image_url: width: 750 }} 750w,{%- endif -%}
-            {%- if collection.image.width >= 1070 -%}{{ collection.image | image_url: width: 1070 }} 1070w,{%- endif -%}
-            {%- if collection.image.width >= 1500 -%}{{ collection.image | image_url: width: 1500 }} 1500w,{%- endif -%}
-            {{ collection.image | image_url }} {{ collection.image.width }}w
-          "
-          src="{{ collection.image | image_url: width: 750 }}"
-          sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px, (min-width: 750px) calc(50vw - 130px), calc(50vw - 55px)"
-          alt="{{ collection.image.alt | escape }}"
-          width="{{ collection.image.width }}"
-          height="{{ collection.image.height }}"
-        >
+    {%- if featured_product != blank -%}
+      <div class="sobrew-collection-hero__spotlight">
+        <div class="sobrew-collection-hero__spotlight-media media gradient">
+          {%- if featured_product.featured_image != blank -%}
+            {{
+              featured_product.featured_image
+              | image_url: width: 900
+              | image_tag:
+                widths: '320, 480, 640, 900',
+                sizes: '(min-width: 990px) 28vw, 100vw',
+                alt: featured_product.featured_image.alt,
+                loading: 'eager'
+            }}
+          {%- elsif section.settings.show_collection_image and collection.image -%}
+            <img
+              srcset="
+                {%- if collection.image.width >= 165 -%}{{ collection.image | image_url: width: 165 }} 165w,{%- endif -%}
+                {%- if collection.image.width >= 360 -%}{{ collection.image | image_url: width: 360 }} 360w,{%- endif -%}
+                {%- if collection.image.width >= 535 -%}{{ collection.image | image_url: width: 535 }} 535w,{%- endif -%}
+                {%- if collection.image.width >= 750 -%}{{ collection.image | image_url: width: 750 }} 750w,{%- endif -%}
+                {%- if collection.image.width >= 1070 -%}{{ collection.image | image_url: width: 1070 }} 1070w,{%- endif -%}
+                {%- if collection.image.width >= 1500 -%}{{ collection.image | image_url: width: 1500 }} 1500w,{%- endif -%}
+                {{ collection.image | image_url }} {{ collection.image.width }}w
+              "
+              src="{{ collection.image | image_url: width: 750 }}"
+              sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 3 }}px, (min-width: 750px) calc(33vw - 55px), 100vw"
+              alt="{{ collection.image.alt | escape }}"
+              width="{{ collection.image.width }}"
+              height="{{ collection.image.height }}"
+            >
+          {%- endif -%}
+        </div>
+        <div class="sobrew-collection-hero__spotlight-copy">
+          <p class="sobrew-collection-hero__eyebrow">Where to start</p>
+          <h2>{{ featured_product.title }}</h2>
+          <p class="sobrew-collection-hero__price">{{ featured_product.price | money }}</p>
+          <p>{{ featured_product.description | strip_html | truncatewords: 20 }}</p>
+          <a href="{{ featured_product.url }}" class="sobrew-home__text-link">View the featured roast</a>
+        </div>
       </div>
     {%- endif -%}
   </div>
